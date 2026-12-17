@@ -16,7 +16,7 @@
 | **Đơn vị** | Trường Đại học Công nghệ Thông tin – ĐHQG-HCM (UIT, VNU-HCMC) |
 | **Học viên thực hiện** | Võ Anh Kiệt (MSHV: `26848109`) |
 | **Email** | [26848109@grad.uit.edu.vn](mailto:26848109@grad.uit.edu.vn) / [anhkiet1227@gmail.com](mailto:anhkiet1227@gmail.com) |
-| **Video báo cáo (YouTube)** | [https://youtu.be/jdDlRkw5rRU](https://youtu.be/jdDlRkw5rRU) |
+| **Video báo cáo (YouTube)** | [https://youtu.be/PKb53kcgoDk](https://youtu.be/PKb53kcgoDk) |
 
 ---
 
