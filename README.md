@@ -27,7 +27,7 @@
 | **Đề cương nghiên cứu** | [Xem / Tải Doc.pdf](./Ki%E1%BB%87t%20V%C3%B5%20Anh%20-%20CS2205.AUG2026.DeCuong.FinalReport.Doc.pdf) | [Tải Doc.docx](./Ki%E1%BB%87t%20V%C3%B5%20Anh%20-%20CS2205.AUG2026.DeCuong.FinalReport.Doc.docx) |
 | **Slide trình bày** | [Xem / Tải Slide.pdf](./Ki%E1%BB%87t%20V%C3%B5%20Anh%20-%20CS2205.AUG2026.DeCuong.FinalReport.Slide.pdf) | [Tải Slide.pptx](./Ki%E1%BB%87t%20V%C3%B5%20Anh%20-%20CS2205.AUG2026.DeCuong.FinalReport.Slide.pptx) |
 | **Poster khoa học** | [Xem / Tải Poster.pdf](./Ki%E1%BB%87t%20V%C3%B5%20Anh%20-%20CS2205.AUG2026.DeCuong.FinalReport.Poster.pdf) | [Tải Poster.pptx](./Ki%E1%BB%87t%20V%C3%B5%20Anh%20-%20CS2205.AUG2026.DeCuong.FinalReport.Poster.pptx) |
-| **Video báo cáo (tối đa 5 phút)** | [YouTube – https://youtu.be/jdDlRkw5rRU](https://youtu.be/jdDlRkw5rRU) | — |
+| **Video báo cáo (tối đa 5 phút)** | [YouTube – https://youtu.be/PKb53kcgoDk](https://youtu.be/PKb53kcgoDk) | — |
 
 ---
 
